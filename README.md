@@ -289,19 +289,19 @@ For issues, questions, or feature requests:
 - ✅ Settings and preferences
 - ✅ IAP integration
 
-### Phase 2 (Planned)
-- [ ] Advanced syntax highlighting with Tree-sitter
-- [ ] Search and replace
-- [ ] Git-lite commits and history
-- [ ] Command palette
-- [ ] Minimap view
+### Phase 2 (Completed)
+- ✅ Advanced syntax highlighting with Tree-sitter
+- ✅ Search and replace
+- ✅ Git-lite commits and history
+- ✅ Command palette
+- ✅ Minimap view
 
-### Phase 3 (Future)
-- [ ] Multiple cursor support
-- [ ] Code folding
-- [ ] Autocomplete
-- [ ] Snippet templates
-- [ ] Export/import workspaces
+### Phase 3 (Completed)
+- ✅ Multiple cursor support
+- ✅ Code folding
+- ✅ Autocomplete
+- ✅ Snippet templates
+- ✅ Export/import workspaces
 
 ## Credits
 
